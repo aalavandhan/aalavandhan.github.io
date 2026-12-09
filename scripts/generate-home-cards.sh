@@ -78,5 +78,7 @@ make_card "another-crypto-carry-trade" \
   "$IMG/another-crypto-carry-trade/og_figure.png"
 make_card "buffetts-leverage" \
   "$IMG/buffetts-leverage/og_figure.png"
+make_card "leverage-and-risk-parity" \
+  "$IMG/leverage-and-risk-parity/og_figure.png"
 
 echo "Done."

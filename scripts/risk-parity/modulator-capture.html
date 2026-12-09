@@ -1,0 +1,60 @@
+<!doctype html>
+<!--
+  Off-screen capture page for the retro boombox modulator (#rp-modulator),
+  used to produce a crisp 2x transparent PNG for the leverage-and-risk-parity
+  OG and home cards:
+
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+      --headless=new --disable-gpu --hide-scrollbars \
+      --default-background-color=00000000 \
+      --force-device-scale-factor=2 --window-size=740,300 \
+      --virtual-time-budget=6100 \
+      --screenshot=assets/images/leverage-and-risk-parity/og_figure.png \
+      scripts/risk-parity/modulator-capture.html
+-->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --page-bg: #fff;
+    --page-text: #292929;
+    --page-muted: #757575;
+    --ui-surface: #fafafa;
+    --ui-surface-active: #f0f0f0;
+    --ui-border: #e6e6e6;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    overflow: hidden;
+  }
+  #rp-modulator {
+    margin: 20px auto !important;
+    width: 660px !important;
+  }
+  #rp-modulator svg {
+    max-width: 660px !important;
+    width: 660px !important;
+    height: auto !important;
+  }
+</style>
+</head>
+<body>
+<div id="rp-modulator" class="rp-viz"></div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="../../assets/js/risk-parity/data.js"></script>
+<script src="../../assets/js/risk-parity/shared.js"></script>
+<script src="../../assets/js/risk-parity/modulator.js"></script>
+<script>
+  window.addEventListener('load', function() {
+    var knob = document.querySelector('.rpm-knob');
+    if (!knob) return;
+    for (var i = 0; i < 14; i++) {
+      knob.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', bubbles: true }));
+    }
+  });
+</script>
+</body>
+</html>

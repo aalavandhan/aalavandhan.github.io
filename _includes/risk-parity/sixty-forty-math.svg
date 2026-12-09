@@ -1,0 +1,50 @@
+<div class="rp-viz" style="margin:48px 0 52px;">
+<svg viewBox="0 0 640 132" width="100%" height="auto" role="img" aria-label="Row-wise scaling: weights column [0.60; 0.40] times asset matrix [0.10, 0.20; 0.04, 0.05] equals contribution matrix [6%, 12%; 1.6%, 2%], showing 6x higher risk contribution from stocks." style="display:block;max-width:640px;margin:0 auto;font-family:Georgia,'Times New Roman',serif;fill:var(--page-text);">
+  <!-- Matrix titles -->
+  <text x="128" y="18" text-anchor="middle" font-size="11.5" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Weights (w)</text>
+  <text x="274" y="18" text-anchor="middle" font-size="11.5" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Assets (μ, σ)</text>
+  <text x="458" y="18" text-anchor="middle" font-size="11.5" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Contribution (μ, σ)</text>
+
+  <!-- Row labels on far left -->
+  <text x="82" y="49" text-anchor="end" dominant-baseline="central" font-size="12" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Stocks</text>
+  <text x="82" y="83" text-anchor="end" dominant-baseline="central" font-size="12" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Bonds</text>
+
+  <!-- ===== 2x1 WEIGHTS VECTOR [x=96..160, y=32..100] ===== -->
+  <path d="M 104,32 L 96,32 L 96,100 L 104,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <path d="M 152,32 L 160,32 L 160,100 L 152,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <text x="128" y="49" text-anchor="middle" dominant-baseline="central" font-size="15">0.60</text>
+  <text x="128" y="83" text-anchor="middle" dominant-baseline="central" font-size="15">0.40</text>
+
+  <!-- Element-wise / row-wise multiply -->
+  <text x="186" y="66" text-anchor="middle" dominant-baseline="central" font-size="17">⊙</text>
+
+  <!-- ===== 2x2 ASSETS MATRIX [μ, σ] [x=212..336, y=32..100] ===== -->
+  <path d="M 220,32 L 212,32 L 212,100 L 220,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <path d="M 328,32 L 336,32 L 336,100 L 328,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <text x="246" y="49" text-anchor="middle" dominant-baseline="central" font-size="15">0.10</text>
+  <text x="302" y="49" text-anchor="middle" dominant-baseline="central" font-size="15">0.20</text>
+  <text x="246" y="83" text-anchor="middle" dominant-baseline="central" font-size="15">0.04</text>
+  <text x="302" y="83" text-anchor="middle" dominant-baseline="central" font-size="15">0.05</text>
+
+  <!-- Equals sign -->
+  <text x="364" y="66" text-anchor="middle" dominant-baseline="central" font-size="18">=</text>
+
+  <!-- ===== 2x2 RESULT MATRIX [Return, Risk] [x=392..524, y=32..100] ===== -->
+  <!-- Symmetric column highlight on risk contributions (12% vs 2%) -->
+  <rect x="462" y="36" width="52" height="60" rx="5" fill="var(--modal-link-mark)" />
+  <path d="M 400,32 L 392,32 L 392,100 L 400,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <path d="M 516,32 L 524,32 L 524,100 L 516,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <text x="428" y="49" text-anchor="middle" dominant-baseline="central" font-size="15">6%</text>
+  <text x="488" y="49" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">12%</text>
+  <text x="428" y="83" text-anchor="middle" dominant-baseline="central" font-size="15">1.6%</text>
+  <text x="488" y="83" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">2%</text>
+
+  <!-- Right-side subtle callout: 6x higher risk contribution -->
+  <path d="M 532,49 L 540,49 L 540,83 L 532,83 M 540,66 L 547,66" fill="none" stroke="var(--rp-drop)" stroke-width="1.2" />
+  <text x="553" y="60" dominant-baseline="central" font-size="11.5" font-weight="600" fill="var(--rp-drop)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">6× higher</text>
+  <text x="553" y="75" dominant-baseline="central" font-size="11" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">risk contribution</text>
+
+  <!-- Quiet symbol note -->
+  <text x="310" y="124" text-anchor="middle" font-size="12" fill="var(--page-muted)">where <tspan font-style="italic">w</tspan> = weight, <tspan font-style="italic">μ</tspan> = return, <tspan font-style="italic">σ</tspan> = risk</text>
+</svg>
+</div>

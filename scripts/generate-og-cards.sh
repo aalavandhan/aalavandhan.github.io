@@ -180,6 +180,12 @@ make_card "buffetts-leverage" 9 \
   "$IMG/buffetts-leverage/og_figure.png" \
   "$BG" "$TEXT" "$MUTED" "$TINT"
 
+# og_figure.png is a static 2x transparent frame of the post's retro boombox risk modulator
+# dialed to 2.5x, captured with headless Chrome via scripts/risk-parity/modulator-capture.html.
+make_card "leverage-and-risk-parity" 10 \
+  "$IMG/leverage-and-risk-parity/og_figure.png" \
+  "$BG" "$TEXT" "$MUTED" "$TINT"
+
 # Site default — used for the home page and any page without its own image.
 make_brand_card "default" \
   "$BG" "$TEXT" "$MUTED" "$TINT" \

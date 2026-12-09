@@ -1,0 +1,56 @@
+<div class="rp-viz" style="margin:48px 0 52px;">
+<svg viewBox="0 0 680 136" width="100%" height="auto" role="img" aria-label="Leverage as a gain transform: weights [0.50; 0.50] times leverage [1x; 4x] transforms Stocks (0.10, 0.20) and Bonds (0.04, 0.05) into equal contributions [5%, 10%; 5%, 10%], assuming 2% financing." style="display:block;max-width:680px;margin:0 auto;font-family:Georgia,'Times New Roman',serif;fill:var(--page-text);">
+  <!-- Matrix titles -->
+  <text x="116" y="18" text-anchor="middle" font-size="11.5" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Weights (w)</text>
+  <text x="218" y="18" text-anchor="middle" font-size="11.5" fill="var(--rp-frontier)" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Leverage (L)</text>
+  <text x="346" y="18" text-anchor="middle" font-size="11.5" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Assets (μ, σ)</text>
+  <text x="516" y="18" text-anchor="middle" font-size="11.5" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Contribution (μ, σ)</text>
+
+  <!-- Row labels on far left -->
+  <text x="72" y="49" text-anchor="end" dominant-baseline="central" font-size="12" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Stocks</text>
+  <text x="72" y="83" text-anchor="end" dominant-baseline="central" font-size="12" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Bonds</text>
+
+  <!-- ===== 2x1 WEIGHTS [x=86..146] ===== -->
+  <path d="M 94,32 L 86,32 L 86,100 L 94,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <path d="M 138,32 L 146,32 L 146,100 L 138,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <text x="116" y="49" text-anchor="middle" dominant-baseline="central" font-size="15">0.60</text>
+  <text x="116" y="83" text-anchor="middle" dominant-baseline="central" font-size="15">0.40</text>
+
+  <text x="167" y="66" text-anchor="middle" dominant-baseline="central" font-size="16">⊙</text>
+
+  <!-- ===== 2x1 LEVERAGE GAIN [x=188..248] ===== -->
+  <path d="M 196,32 L 188,32 L 188,100 L 196,100" fill="none" stroke="var(--rp-frontier)" stroke-width="1.5" />
+  <path d="M 240,32 L 248,32 L 248,100 L 240,100" fill="none" stroke="var(--rp-frontier)" stroke-width="1.5" />
+  <text x="218" y="49" text-anchor="middle" dominant-baseline="central" font-size="15" fill="var(--rp-frontier)">1×</text>
+  <text x="218" y="83" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700" fill="var(--rp-frontier)">6×</text>
+
+  <text x="269" y="66" text-anchor="middle" dominant-baseline="central" font-size="16">⊙</text>
+
+  <!-- ===== 2x2 ASSETS [x=290..402] ===== -->
+  <path d="M 298,32 L 290,32 L 290,100 L 298,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <path d="M 394,32 L 402,32 L 402,100 L 394,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <text x="320" y="49" text-anchor="middle" dominant-baseline="central" font-size="15">0.10</text>
+  <text x="372" y="49" text-anchor="middle" dominant-baseline="central" font-size="15">0.20</text>
+  <text x="320" y="83" text-anchor="middle" dominant-baseline="central" font-size="15">0.04</text>
+  <text x="372" y="83" text-anchor="middle" dominant-baseline="central" font-size="15">0.05</text>
+
+  <text x="428" y="66" text-anchor="middle" dominant-baseline="central" font-size="18">=</text>
+
+  <!-- ===== 2x2 RESULT [x=454..578] ===== -->
+  <rect x="520" y="36" width="50" height="60" rx="5" fill="var(--modal-link-mark)" />
+  <path d="M 462,32 L 454,32 L 454,100 L 462,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <path d="M 570,32 L 578,32 L 578,100 L 570,100" fill="none" stroke="var(--page-text)" stroke-width="1.4" />
+  <text x="488" y="49" text-anchor="middle" dominant-baseline="central" font-size="15">6%</text>
+  <text x="545" y="49" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">12%</text>
+  <text x="488" y="83" text-anchor="middle" dominant-baseline="central" font-size="15">5.6%</text>
+  <text x="545" y="83" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">12%</text>
+
+  <!-- Right-side callout: Equal risk (1:1) -->
+  <path d="M 586,49 L 594,49 L 594,83 L 586,83 M 594,66 L 601,66" fill="none" stroke="var(--rp-frontier)" stroke-width="1.2" />
+  <text x="607" y="60" dominant-baseline="central" font-size="11.5" font-weight="600" fill="var(--rp-frontier)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Equal risk</text>
+  <text x="607" y="75" dominant-baseline="central" font-size="11" fill="var(--page-muted)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">(1 : 1 parity)</text>
+
+  <!-- Quiet note -->
+  <text x="340" y="124" text-anchor="middle" font-size="11.5" fill="var(--page-muted)">levered bond return = 6(4%) − 5(2%) = 14%, assuming a 2% borrowing rate</text>
+</svg>
+</div>
