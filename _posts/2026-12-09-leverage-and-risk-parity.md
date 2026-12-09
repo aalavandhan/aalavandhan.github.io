@@ -103,7 +103,7 @@ Returning to our earlier 60/40 example, simply increasing the leverage on the bo
 
 {% include risk-parity/parity-transform.svg %}
 
-This seemingly simple trick *increases* expected return, while also *reducing* portfolio volatility.
+This seemingly simple trick *increases* expected return, while maintaining or *reducing* portfolio volatility.
 
 <div id="rp-wave" class="rp-viz"></div>
 <script defer src="/assets/js/risk-parity/wave.js"></script>
