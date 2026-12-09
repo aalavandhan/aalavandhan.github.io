@@ -24,7 +24,7 @@ For decades, **60/40 stocks and bonds** has been the default diversified portfol
 
     60/40 remains the [default benchmark](https://workplace.vanguard.com/insights-and-research/report/how-america-saves-2026.html) across advisors and retirement plans.
 
-Stocks and bonds are [uncorrelated](https://en.wikipedia.org/wiki/Correlation) — they often move independently, with bonds rallying when stocks fall. 
+Stocks and bonds are [uncorrelated](https://en.wikipedia.org/wiki/Correlation) — they tend to move independently, and typically bonds rally when stocks fall.
 
 60% in stocks provides *long-term growth and compounding*, and 40% in high-grade bonds provides steady income and *dampens volatility during drawdowns*.
 
@@ -42,7 +42,7 @@ Watching a drawdown erase a third of a net worth built over decades of hard work
 
 Americans remain [skeptical of the stock market](https://news.gallup.com/poll/660161/stocks-fall-gold-rises-real-estate-best-investment.aspx) — they rank real estate (37%), gold (23%), and cash and bonds (18%) as better long-term investments than equities (16%).
 
-[^crashes]: [Research on household finances](https://www.nber.org/papers/w14813) shows that people who live through major crashes often exit stocks completely and retreat to cash for decades — precisely when forward returns are highest. 
+[^crashes]: [Research on household finances](https://www.nber.org/papers/w14813) shows that people who live through major crashes often exit stocks and retreat to cash for decades — precisely when forward returns are highest.
 
     Volatility cuts both ways. Downside swings scare investors out at the bottom, while upside volatility acts like a bubble machine — pulling people in near the top and setting up the next protracted drawdown in a vicious cycle.
 
@@ -54,7 +54,7 @@ Ironically, equities have vastly outperformed every other major asset class over
 
 {% include risk-parity/equities-vs-all.svg %}
 
-There is no greater [wealth-generation machine](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html) available to ordinary people. At least 3 million Americans have more than a million dollars in their 401(k)s, built simply through consistent, automated payroll contributions.[^millionaires]
+There is no greater [wealth-generation machine](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html) available to ordinary people. Roughly 3 million Americans have more than a million dollars in their 401(k)s, built simply through consistent, automated payroll contributions.[^millionaires]
 
 [^millionaires]: Fidelity alone counts a record [769,000 401(k) millionaires](https://finance.yahoo.com/economy/article/fidelity-769000-savers-have-1-million-or-more-in-their-401k-090000462.html) (Q2 2026) across roughly 24% of the U.S. retirement market by assets. Extrapolating across all providers gives a ballpark above 3 million.
 
@@ -73,7 +73,7 @@ Simply creating a portfolio of uncorrelated assets [does not mean you're diversi
 
 Diversification, as defined in [Modern Portfolio Theory](https://en.wikipedia.org/wiki/Modern_portfolio_theory), requires spreading capital across uncorrelated assets to *reduce* portfolio risk *without* giving up expected return. Owning uncorrelated assets is necessary, but not sufficient. 
 
-> "It's not the fraction that you have in stocks versus bonds that stabilizes your risk. It's the amount of risk of that mix you have." <br/>— Robert Merton, Nobel winner
+> "It's not the fraction that you have in stocks versus bonds that stabilizes your risk. It's the amount of risk of that mix you have." <br/>— Robert Merton, Nobel laureate
 
 
 A simple 60/40 portfolio does not lower risk as much as practically required, while still lowering your returns. The simple mathematical reason is the lack of [risk parity](https://en.wikipedia.org/wiki/Risk_parity).[^rp]
@@ -84,9 +84,9 @@ A simple 60/40 portfolio does not lower risk as much as practically required, wh
 
 {% include risk-parity/sixty-forty-math.svg %}
 
-Even when stocks and bonds move in opposite directions, their magnitudes don't match: a **-12%** drop in stocks against a **+2%** gain in bonds still leaves the portfolio down **-10%**.
+Even when stocks and bonds move in opposite directions, their relative impacts don't match: a **20%** drop in stocks (−12% to the portfolio) against a **5%** gain in bonds (+2%) still leaves 60/40 down **10%**.
 
-Historically, stocks account for 94% of a 60/40 portfolio's risk, making it practically a stock-only portfolio with worse performance.
+Historically, stocks account for over 90% of a 60/40 portfolio's risk, making it practically a stock-only portfolio with worse performance.
 
 ### Getting to risk parity
 
@@ -99,7 +99,7 @@ Risk can neither be created nor destroyed; it can, however, be transformed with 
 
 *Turn the knob*
 
-Returning to our earlier 60/40 example, simply increasing the leverage on the bond sleeve brings both assets to risk parity. 
+Returning to our earlier 60/40 example, simply increasing the leverage on the bond sleeve brings both assets to risk parity.
 
 {% include risk-parity/parity-transform.svg %}
 
@@ -108,7 +108,7 @@ This seemingly simple trick *increases* expected return, while also *reducing* p
 <div id="rp-wave" class="rp-viz"></div>
 <script defer src="/assets/js/risk-parity/wave.js"></script>
 
-*A 60/40 parity mix performs as well as simply holding stocks, with far less volatility*
+*An illustrative parity mix performs as well as simply holding stocks, with far less volatility*
 
 
 ### Bridgewater
@@ -137,13 +137,13 @@ Because those positions still rely on derivatives margin, the risk is unforgivin
 
 ### Making parity accessible
 
-The merits of [parity portfolios](https://www.investopedia.com/terms/r/risk-parity.asp) are well understood and [incontrovertible](#modal-backtest). If parity portfolios were as simple as [index funds]({% post_url 2026-10-19-the-way-of-the-index %}), they could pull more savers into the market outside locked, long-horizon accounts.
+The merits of [parity portfolios](https://www.investopedia.com/terms/r/risk-parity.asp) are [well documented](#modal-backtest). If parity portfolios were as simple as [index funds]({% post_url 2026-10-19-the-way-of-the-index %}), they could pull more savers into the market outside locked, long-horizon accounts.
 
 Lower-risk portfolios provide genuine liquidity — the optionality to enter and exit when needed without risking a forced sale near the bottom of a deep drawdown — which is what most average savers actually require.
 
 With the [recent ETF explosion](https://etfgi.com/news/press-releases/2026/10/etfgi-reports-etfs-industry-us-breaks-full-year-net-inflow-record-156), a handful of buy-and-hold parity funds now exist, though they remain expensive and tax-inefficient.[^retail]
 
-[^retail]: Futures-backed parity ETFs like ALLW (Bridgewater's All Weather ETF, 0.85% fee, ~1.8x), RPAR (0.52%, ~1.2x), and NTSX (0.20%, 1.5x) bring institutional financing into a buy-and-hold wrapper, but charge steeper fees than plain index funds, distribute annual taxable income from cash collateral and futures gains, and lock you into their fixed basket.
+[^retail]: Futures-backed parity ETFs like ALLW (Bridgewater's All Weather ETF, 0.85% fee, ~1.8x), RPAR (0.52%, ~1.2x), and UPAR (0.68%, ~1.7x) bring institutional financing into a buy-and-hold wrapper, but charge steeper fees than plain index funds, distribute annual taxable income from cash collateral and futures gains, and lock you into their fixed basket.
 
 Building one yourself is possible, but quite messy — rebalancing creates tax drag, shifting volatilities demand active risk management, and with no other way to source leverage, you're forced into margin positions with constant liquidation risk.
 
@@ -177,7 +177,7 @@ There is untapped latent demand for long-term [durable leverage](https://chat.2f
 <div class="rp-modal-grid">
 <div class="rp-modal-left" markdown="1">
 
-Over fifty years (1975–2025), a monthly-rebalanced 60% U.S. stocks / 40% 10-year Treasuries mix trailed stocks by 2.1% a year — giving up 61% of ending wealth while still taking nearly a 30% drawdown.
+Over fifty years (1975–2025, month-end returns), a monthly-rebalanced 60% U.S. stocks / 40% 10-year Treasuries mix trailed stocks by 2.1% a year — giving up 61% of ending wealth while still taking nearly a 30% drawdown.
 
 | Portfolio (1975–2025) | CAGR | Vol | Sharpe | Max DD | $1 → |
 |---|---:|---:|---:|---:|---:|
@@ -204,16 +204,16 @@ Over fifty years (1975–2025), a monthly-rebalanced 60% U.S. stocks / 40% 10-ye
 <div class="rp-modal-grid">
 <div class="rp-modal-left" markdown="1">
 
-We combine four uncorrelated streams — stocks (SPY), Treasuries (IEF), gold (GLD), and a systematic 12-month trend sleeve — at risk parity over twenty years (2006–2026), funded at T-bill rates.
+We combine three uncorrelated ETFs — U.S. stocks (SPY), 7–10Y Treasuries (IEF), and gold (GLD) — at risk parity over twenty years (2006–2026, month-end returns, funded at T-bill rates).
 
 | Portfolio (2006–2026) | CAGR | Vol | Sharpe | Max DD | $1 → |
 |---|---:|---:|---:|---:|---:|
-| **Parity (high return)** | **11.4%** | **10.6%** | **0.92** | **-16.5%** | **$9.31** |
+| **Parity (high return)** | **11.6%** | **14.0%** | **0.74** | **-31.3%** | **$9.51** |
 | **S&P 500** | 10.9% | 15.1% | 0.65 | -50.8% | $8.46 |
-| **Parity (low vol)** | **9.0%** | **8.0%** | **0.92** | **-12.3%** | **$5.95** |
+| **Parity (low vol)** | **8.3%** | **9.1%** | **0.74** | **-21.0%** | **$5.12** |
 | **60/40** | 8.2% | 9.3% | 0.71 | -29.5% | $5.04 |
 
-At both ends, parity strictly dominates the benchmark: it beats 60/40 with higher return and lower volatility (and less than half the drawdown), and beats the S&P 500 with lower volatility and two-thirds less drawdown.
+Even with just three passive ETFs, parity beats both benchmarks: outperforming 60/40 with lower volatility and nearly 30% less drawdown, and beating the S&P 500 with lower volatility and nearly 40% less drawdown.
 
 </div>
 <div class="rp-modal-right" markdown="1">

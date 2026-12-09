@@ -45,9 +45,9 @@
     root.appendChild(legWrap);
 
     var series = [
-      { key: 'quad_2x',  color: C.parity,   label: 'Parity (high return)' },
+      { key: 'trio_2x',  color: C.parity,   label: 'Parity (high return)' },
       { key: 'spy',      color: C.spy,      label: 'S&P 500',              dash: true },
-      { key: 'quad_15x', color: C.frontier, label: 'Parity (low vol)' },
+      { key: 'trio_13x', color: C.frontier, label: 'Parity (low vol)' },
       { key: 'p6040',    color: C.mix,      label: '60/40',                dash: true }
     ];
 

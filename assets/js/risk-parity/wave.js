@@ -11,7 +11,7 @@
   // Shared series colours, matching the other charts in the post: stocks blue, bonds green, 60/40 teal
   var P = { stock: C.spy, bond: C.frontier, mix: C.mix, band: C.muted };
 
-  var PARITY = 2.29;      // leverage that lifts IEF to SPY's volatility (from the post)
+  var PARITY = 6;         // bond leverage matching the 6× parity matrix above
   var END = 100;          // where stocks finish (arbitrary units)
   var SWING = 32;         // size of stocks' wiggle around their trend (exaggerated for clarity)
   var W_STOCK = 0.6, W_BOND = 0.4;
@@ -50,7 +50,7 @@
     return { s: normalise(S), b: normalise(B) };
   })();
 
-  // The 60/40 path at a given bond leverage (unlevered bonds have 1/2.29 of stocks' return and swing)
+  // The 60/40 path at a given bond leverage (unlevered bonds have 1/6 of stocks' risk contribution)
   function paths(lev) {
     var scale = lev / PARITY, S = new Array(N), B = new Array(N), Mx = new Array(N);
     for (var i = 0; i < N; i++) {
@@ -73,7 +73,7 @@
   var BASE_END = paths(1).endM;
   var ROWS = [
     { lev: 1, out: '60/40' },
-    { lev: PARITY, out: '60/40 at parity', animate: true }
+    { lev: PARITY, out: 'At parity', animate: true }
   ];
 
   // Bottom row's leverage loop: hold unlevered, ramp to parity, hold, ramp back
@@ -94,7 +94,7 @@
     }
     return 1;
   }
-  function bondLabel(lev) { return (lev === 1 ? '' : lev.toFixed(2) + '× ') + 'Bonds'; }
+  function bondLabel(lev) { return (lev === 1 ? '' : lev.toFixed(1) + '× ') + 'Bonds'; }
 
   RP.mount('rp-wave', function(root) {
     var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -198,7 +198,7 @@
     function draw() {
       rows.forEach(function(row) {
         if (row.animate) {
-          row.bondT.text(row.lev.toFixed(2) + '× Bonds');
+          row.bondT.text(row.lev.toFixed(1) + '× Bonds');
           // the output only earns its "at parity" name once bonds are fully levered
           row.outT.style('opacity', 0.3 + 0.7 * (row.lev - 1) / (PARITY - 1));
         }

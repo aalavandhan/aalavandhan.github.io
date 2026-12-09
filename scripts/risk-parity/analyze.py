@@ -383,6 +383,16 @@ def main():
     port_results["trio_raw"] = pack_custom(
         "trio_raw", f"3-Asset Parity: SPY/IEF/GLD ({trio_gross:.2f}x)", w_trio_unit, trio_gross, 0.0, st_trio_raw
     )
+    r_trio_13x = simulate_portfolio(w_trio_unit, rets, rf_monthly, leverage=1.30)
+    st_trio_13x = portfolio_stats(r_trio_13x, rf_monthly)
+    port_results["trio_13x"] = pack_custom(
+        "trio_13x", "3-Asset Parity (low vol, 1.30x)", w_trio_unit, 1.30, 0.0, st_trio_13x
+    )
+    r_trio_2x = simulate_portfolio(w_trio_unit, rets, rf_monthly, leverage=2.00)
+    st_trio_2x = portfolio_stats(r_trio_2x, rf_monthly)
+    port_results["trio_2x"] = pack_custom(
+        "trio_2x", "3-Asset Parity (high return, 2.00x)", w_trio_unit, 2.00, 0.0, st_trio_2x
+    )
     port_results["trio_spy"] = pack_custom(
         "trio_spy", f"3-Asset Parity @ SPY Vol ({trio_total_lev:.2f}x)", w_trio_unit, trio_total_lev, 0.0, st_trio_spy
     )
