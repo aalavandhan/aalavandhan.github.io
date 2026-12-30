@@ -1,0 +1,230 @@
+<figure class="ss-figure" style="margin:40px 0;">
+<svg class="ss-svg" viewBox="0 0 680 260" width="680" height="260" role="img" aria-label="Animated technical illustration of a solar sail spacecraft accelerating away from the sun under continuous photon pressure" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .ss-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: var(--ui-surface, #fafafa);
+      border: 1px solid var(--ui-border, #e6e6e6);
+      border-radius: 4px;
+      color: var(--page-text, #292929);
+    }
+    .ss-ink { stroke: currentColor; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ss-fill { fill: currentColor; }
+    .ss-muted { stroke: var(--page-muted, #757575); fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ss-sail-a { fill: var(--page-bg, #fff); fill-opacity: 0.9; stroke: currentColor; stroke-width: 1.45; stroke-linejoin: round; }
+    .ss-sail-b { fill: currentColor; fill-opacity: 0.06; stroke: currentColor; stroke-width: 1.4; stroke-linejoin: round; }
+    .ss-bus { fill: var(--page-bg, #fff); stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; }
+    .ss-label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9px;
+      letter-spacing: 0.08em;
+      fill: var(--page-muted, #757575);
+    }
+
+    /* Slowly rotating etched solar corona */
+    .ss-corona {
+      transform-origin: 0px 130px;
+      animation: ss-sun-spin 42s linear infinite;
+    }
+
+    /* Continuous photon pulses radiating outward from sun */
+    .ss-photon {
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.1;
+      stroke-dasharray: 6 16;
+      opacity: 0.36;
+      animation: ss-beam-flow 1.4s linear infinite;
+    }
+    .ss-photon-b { animation-delay: -0.45s; opacity: 0.28; }
+    .ss-photon-c { animation-delay: -0.9s;  opacity: 0.32; }
+
+    /* Two-layer parallax starfield */
+    .ss-stars-far  { animation: ss-drift-far  20s linear infinite; }
+    .ss-stars-near { animation: ss-drift-near 11s linear infinite; }
+
+    /* Solar sail accelerating smoothly from near the sun across space */
+    .ss-craft-track {
+      animation: ss-accelerate 7.5s cubic-bezier(0.32, 0.02, 0.82, 0.72) infinite;
+    }
+    .ss-craft-tilt {
+      transform-origin: 0px 0px;
+      animation: ss-subtle-rock 3.8s ease-in-out infinite;
+    }
+
+    @keyframes ss-sun-spin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @keyframes ss-beam-flow {
+      from { stroke-dashoffset: 44; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes ss-drift-far {
+      from { transform: translateX(0px); }
+      to   { transform: translateX(-220px); }
+    }
+    @keyframes ss-drift-near {
+      from { transform: translateX(0px); }
+      to   { transform: translateX(-220px); }
+    }
+    @keyframes ss-accelerate {
+      0%   { transform: translate(150px, 130px) scale(0.92); opacity: 0; }
+      10%  { transform: translate(172px, 130px) scale(0.94); opacity: 1; }
+      84%  { transform: translate(555px, 130px) scale(1.03); opacity: 1; }
+      100% { transform: translate(625px, 130px) scale(1.05); opacity: 0; }
+    }
+    @keyframes ss-subtle-rock {
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50%      { transform: translateY(-3px) rotate(1.2deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ss-corona, .ss-photon, .ss-stars-far, .ss-stars-near, .ss-craft-track, .ss-craft-tilt { animation: none; }
+      .ss-craft-track { transform: translate(400px, 130px); opacity: 1; }
+    }
+  </style>
+
+  <defs>
+    <radialGradient id="ss-sun-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#f5c542" stop-opacity="0.30"/>
+      <stop offset="48%"  stop-color="#f5c542" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#f5c542" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ss-sun-core" cx="42%" cy="42%" r="58%">
+      <stop offset="0%"   stop-color="#f7d56b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e5a920" stop-opacity="0.16"/>
+    </radialGradient>
+    <linearGradient id="ss-sail-lit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#fffdf5" stop-opacity="0.95"/>
+      <stop offset="55%"  stop-color="#f2efe6" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#dcd9cf" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="ss-sail-mid" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#eae7de" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.92"/>
+    </linearGradient>
+    <clipPath id="ss-frame-clip">
+      <rect x="0" y="0" width="680" height="260"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ss-frame-clip)">
+    <!-- Parallax starfield (far) -->
+    <g class="ss-stars-far" fill="currentColor" opacity="0.18">
+      <circle cx="110" cy="34" r="0.8"/><circle cx="178" cy="74" r="0.7"/><circle cx="145" cy="212" r="0.8"/><circle cx="205" cy="184" r="0.7"/>
+      <circle cx="330" cy="34" r="0.8"/><circle cx="398" cy="74" r="0.7"/><circle cx="365" cy="212" r="0.8"/><circle cx="425" cy="184" r="0.7"/>
+      <circle cx="550" cy="34" r="0.8"/><circle cx="618" cy="74" r="0.7"/><circle cx="585" cy="212" r="0.8"/><circle cx="645" cy="184" r="0.7"/>
+      <circle cx="770" cy="34" r="0.8"/><circle cx="838" cy="74" r="0.7"/><circle cx="805" cy="212" r="0.8"/><circle cx="865" cy="184" r="0.7"/>
+    </g>
+    <!-- Parallax starfield (near) -->
+    <g class="ss-stars-near" fill="currentColor" opacity="0.30">
+      <circle cx="135" cy="52" r="1.1"/><circle cx="195" cy="228" r="1.0"/><circle cx="162" cy="158" r="0.9"/>
+      <circle cx="355" cy="52" r="1.1"/><circle cx="415" cy="228" r="1.0"/><circle cx="382" cy="158" r="0.9"/>
+      <circle cx="575" cy="52" r="1.1"/><circle cx="635" cy="228" r="1.0"/><circle cx="602" cy="158" r="0.9"/>
+      <circle cx="795" cy="52" r="1.1"/><circle cx="855" cy="228" r="1.0"/><circle cx="822" cy="158" r="0.9"/>
+    </g>
+
+    <!-- Etched celestial half-Sun on the left edge (centered at x=0, y=130) -->
+    <circle cx="0" cy="130" r="145" fill="url(#ss-sun-glow)"/>
+    <g class="ss-corona">
+      <g class="ss-muted" stroke-width="0.95" opacity="0.55">
+        <line x1="0"   y1="48"  x2="0"   y2="32"/>
+        <line x1="0"   y1="212" x2="0"   y2="228"/>
+        <line x1="82"  y1="130" x2="98"  y2="130"/>
+        <line x1="-82" y1="130" x2="-98" y2="130"/>
+        <line x1="58"  y1="72"  x2="70"  y2="60"/>
+        <line x1="58"  y1="188" x2="70"  y2="200"/>
+        <line x1="-58" y1="72"  x2="-70" y2="60"/>
+        <line x1="-58" y1="188" x2="-70" y2="200"/>
+        <line x1="31"  y1="54"  x2="38"  y2="40"/>
+        <line x1="31"  y1="206" x2="38"  y2="220"/>
+        <line x1="76"  y1="99"  x2="90"  y2="92"/>
+        <line x1="76"  y1="161" x2="90"  y2="168"/>
+        <line x1="-31" y1="54"  x2="-38" y2="40"/>
+        <line x1="-31" y1="206" x2="-38" y2="220"/>
+        <line x1="-76" y1="99"  x2="-90" y2="92"/>
+        <line x1="-76" y1="161" x2="-90" y2="168"/>
+      </g>
+      <circle cx="0" cy="130" r="76" class="ss-muted" stroke-width="0.7" stroke-dasharray="2 5" opacity="0.5"/>
+    </g>
+    <!-- Sun disc + inner concentric astronomical engraving -->
+    <circle cx="0" cy="130" r="64" fill="url(#ss-sun-core)" stroke="currentColor" stroke-width="1.5"/>
+    <circle cx="0" cy="130" r="52" class="ss-muted" stroke-width="0.65" opacity="0.45"/>
+    <circle cx="0" cy="130" r="36" class="ss-muted" stroke-width="0.55" stroke-dasharray="3 4" opacity="0.35"/>
+
+    <!-- Continuous fanning photon streams from sun across frame -->
+    <g>
+      <line x1="78" y1="62"  x2="650" y2="44"  class="ss-photon"/>
+      <line x1="88" y1="96"  x2="655" y2="88"  class="ss-photon ss-photon-b"/>
+      <line x1="92" y1="130" x2="660" y2="130" class="ss-photon ss-photon-c"/>
+      <line x1="88" y1="164" x2="655" y2="172" class="ss-photon"/>
+      <line x1="78" y1="198" x2="650" y2="216" class="ss-photon ss-photon-b"/>
+    </g>
+
+    <!-- Accelerating Solar Sail Spacecraft (3/4 perspective, billowing forward under photon wind) -->
+    <g class="ss-craft-track">
+      <g class="ss-craft-tilt">
+        <!-- Subtle reflected photon glints off sunlit face -->
+        <line x1="-10" y1="-44" x2="-46" y2="-66" class="ss-muted" stroke-width="0.85" stroke-dasharray="3 5" opacity="0.45"/>
+        <line x1="-10" y1="44"  x2="-46" y2="66"  class="ss-muted" stroke-width="0.85" stroke-dasharray="3 5" opacity="0.45"/>
+
+        <!-- Trailing tension tethers: sail on the right pulls payload on the left -->
+        <g class="ss-muted" stroke-width="0.7" opacity="0.55">
+          <line x1="-46" y1="0" x2="4"   y2="-86"/>
+          <line x1="-46" y1="0" x2="30"  y2="-24"/>
+          <line x1="-46" y1="0" x2="-4"  y2="86"/>
+          <line x1="-46" y1="0" x2="-30" y2="24"/>
+        </g>
+
+        <!-- Trailing CubeSat payload bus (being pulled forward by the sail) -->
+        <line x1="-58" y1="0" x2="-4.5" y2="0" class="ss-ink" stroke-width="1.35"/>
+        <rect x="-54" y="-7" width="16" height="14" rx="1.8" class="ss-bus"/>
+        <circle cx="-59" cy="0" r="1.5" class="ss-fill"/>
+        <line x1="-46" y1="-7" x2="-46" y2="-15" class="ss-ink" stroke-width="1.3"/>
+        <line x1="-46" y1="7"  x2="-46" y2="15"  class="ss-ink" stroke-width="1.3"/>
+
+        <!-- 4 billowing Mylar sail quadrants with catenary curved outer edges -->
+        <!-- Hub: (0, 0). Corners (foreshortened 3/4 square):
+             Top (4, -86), Far-Right (30, -24), Bottom (-4, 86), Near-Left (-30, 24) -->
+        <!-- Upper-left quadrant (sunlit) -->
+        <path d="M 0,0 Q -2,-44 4,-86 Q -18,-36 -30,24 Q -12,12 0,0 Z" fill="url(#ss-sail-lit)" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+        <!-- Upper-right quadrant (angled slightly away) -->
+        <path d="M 0,0 Q 10,-42 4,-86 Q 24,-54 30,-24 Q 16,-12 0,0 Z" fill="url(#ss-sail-mid)" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+        <!-- Lower-left quadrant (angled) -->
+        <path d="M 0,0 Q -14,12 -30,24 Q -22,58 -4,86 Q -6,44 0,0 Z" fill="url(#ss-sail-mid)" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+        <!-- Lower-right quadrant (billowing forward, bright specular catch) -->
+        <path d="M 0,0 Q 16,-12 30,-24 Q 24,38 -4,86 Q 4,44 0,0 Z" fill="url(#ss-sail-lit)" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+
+        <!-- Curved ripstop / foil seam lines showing 3D billow -->
+        <g class="ss-muted" stroke-width="0.6" opacity="0.42">
+          <path d="M 2,-43  Q -8,-14 -15,12"/>
+          <path d="M 3,-64  Q -12,-24 -22,18"/>
+          <path d="M 2,-43  Q 13,-28 15,-12"/>
+          <path d="M -2,43  Q -10,30 -15,12"/>
+          <path d="M -2,43  Q 12,18  15,-12"/>
+          <path d="M -3,64  Q 16,28  22,-18"/>
+        </g>
+
+        <!-- Four structural carbon-fiber diagonal booms -->
+        <line x1="4"   y1="-86" x2="-4"  y2="86"  class="ss-ink" stroke-width="1.75"/>
+        <line x1="-30" y1="24"  x2="30"  y2="-24" class="ss-ink" stroke-width="1.75"/>
+
+        <!-- Corner tensioning grommets -->
+        <circle cx="4"   cy="-86" r="2.2" class="ss-fill"/>
+        <circle cx="30"  cy="-24" r="2.2" class="ss-fill"/>
+        <circle cx="-4"  cy="86"  r="2.2" class="ss-fill"/>
+        <circle cx="-30" cy="24"  r="2.2" class="ss-fill"/>
+
+        <!-- Central deployment hub -->
+        <circle cx="0" cy="0" r="4.2" class="ss-bus"/>
+        <circle cx="0" cy="0" r="1.6" class="ss-fill"/>
+      </g>
+    </g>
+
+    <!-- Minimal corner caption -->
+    <text x="664" y="246" text-anchor="end" class="ss-label">SOLAR SAIL</text>
+  </g>
+</svg>
+</figure>

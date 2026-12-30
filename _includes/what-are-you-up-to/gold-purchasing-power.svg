@@ -1,0 +1,111 @@
+<figure class="gp-figure" style="margin:40px 0;">
+<svg class="gp-svg" viewBox="0 0 680 296" width="680" height="296" role="img" aria-label="Illustrative 2,000-year time series of gold real purchasing power indexed to 1930 = 1x" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .gp-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: var(--ui-surface, #fafafa);
+      border: 1px solid var(--ui-border, #e6e6e6);
+      border-radius: 4px;
+      color: var(--page-text, #292929);
+    }
+    .gp-grid { stroke: var(--ui-border, #e6e6e6); stroke-width: 1; }
+    .gp-axis { stroke: var(--page-muted, #888); stroke-width: 1; opacity: 0.55; }
+    .gp-ref  { stroke: var(--page-muted, #757575); stroke-width: 1.1; stroke-dasharray: 4 4; opacity: 0.75; }
+    .gp-line { fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linejoin: round; stroke-linecap: round; }
+    .gp-dot  { fill: currentColor; }
+    .gp-dot-m { fill: var(--page-bg, #fff); stroke: currentColor; stroke-width: 1.35; }
+    .gp-stem { stroke: var(--page-muted, #888); stroke-width: 0.85; opacity: 0.6; }
+    .gp-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      fill: currentColor;
+    }
+    .gp-sub {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 8.5px;
+      fill: var(--page-muted, #757575);
+    }
+    .gp-tick {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9px;
+      fill: var(--page-muted, #757575);
+    }
+    .gp-anno {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 9.2px;
+      fill: var(--page-muted, #555);
+    }
+  </style>
+
+  <!-- Header -->
+  <text x="52" y="22" class="gp-title">Gold real purchasing power (1930 = 1×, log scale)</text>
+
+  <!-- Grid & axes -->
+  <line x1="52" y1="225.0" x2="656" y2="225.0" class="gp-grid"/>
+  <text x="44" y="228.5" text-anchor="end" class="gp-tick">0.5×</text>
+  <line x1="52" y1="180.7" x2="656" y2="180.7" class="gp-ref"/>
+  <text x="44" y="184.2" text-anchor="end" class="gp-tick">1×</text>
+  <line x1="52" y1="136.4" x2="656" y2="136.4" class="gp-grid"/>
+  <text x="44" y="139.9" text-anchor="end" class="gp-tick">2×</text>
+  <line x1="52" y1="92.1" x2="656" y2="92.1" class="gp-grid"/>
+  <text x="44" y="95.6" text-anchor="end" class="gp-tick">4×</text>
+  <line x1="52" y1="47.9" x2="656" y2="47.9" class="gp-grid"/>
+  <text x="44" y="51.4" text-anchor="end" class="gp-tick">8×</text>
+  <line x1="52.0" y1="262" x2="52.0" y2="266" class="gp-axis"/>
+  <text x="52.0" y="278" text-anchor="middle" class="gp-tick">1 AD</text>
+  <line x1="200.9" y1="262" x2="200.9" y2="266" class="gp-axis"/>
+  <text x="200.9" y="278" text-anchor="middle" class="gp-tick">500</text>
+  <line x1="350.1" y1="262" x2="350.1" y2="266" class="gp-axis"/>
+  <text x="350.1" y="278" text-anchor="middle" class="gp-tick">1000</text>
+  <line x1="499.3" y1="262" x2="499.3" y2="266" class="gp-axis"/>
+  <text x="499.3" y="278" text-anchor="middle" class="gp-tick">1500</text>
+  <line x1="648.5" y1="262" x2="648.5" y2="266" class="gp-axis"/>
+  <text x="648.5" y="278" text-anchor="middle" class="gp-tick">2000</text>
+  <line x1="52" y1="262" x2="656" y2="262" class="gp-axis"/>
+
+  <!-- Single unified smooth curve -->
+  <path class="gp-line" d="M 52.0 180.7 C 52.9 180.6, 55.6 179.1, 57.4 180.0 C 59.2 180.9, 61.0 185.2, 62.8 186.3 C 64.6 187.4, 66.4 188.3, 68.2 186.6 C 70.0 184.9, 71.8 178.5, 73.6 176.0 C 75.4 173.5, 77.2 173.0, 79.0 171.6 C 80.8 170.3, 82.6 167.1, 84.4 167.9 C 86.2 168.8, 88.0 174.8, 89.8 177.0 C 91.6 179.1, 93.5 181.1, 95.3 181.0 C 97.1 180.9, 98.9 178.3, 100.7 176.6 C 102.5 174.9, 104.3 169.4, 106.1 170.6 C 107.9 171.8, 109.7 181.4, 111.5 183.8 C 113.3 186.2, 115.1 187.1, 116.9 184.8 C 118.7 182.6, 120.5 173.1, 122.3 170.4 C 124.1 167.7, 125.9 169.6, 127.7 168.6 C 129.5 167.6, 131.3 166.5, 133.1 164.3 C 134.9 162.0, 136.7 154.5, 138.5 155.1 C 140.3 155.8, 142.1 165.2, 143.9 168.0 C 145.7 170.7, 147.6 170.9, 149.4 171.6 C 151.2 172.4, 153.1 172.6, 154.9 172.5 C 156.7 172.3, 158.6 171.9, 160.4 170.5 C 162.2 169.2, 164.1 165.8, 165.9 164.4 C 167.7 162.9, 169.6 161.0, 171.4 161.8 C 173.2 162.6, 175.1 167.2, 176.9 169.0 C 178.7 170.9, 180.6 172.0, 182.4 173.0 C 184.2 174.0, 186.1 174.7, 187.9 175.2 C 189.7 175.7, 191.6 175.6, 193.4 175.9 C 195.2 176.1, 197.1 177.1, 198.9 176.5 C 200.7 175.8, 202.6 170.7, 204.4 172.0 C 206.2 173.2, 208.1 182.1, 209.9 184.1 C 211.7 186.0, 213.6 184.8, 215.4 183.4 C 217.2 182.1, 219.1 177.6, 220.9 175.9 C 222.7 174.3, 224.6 175.1, 226.4 173.5 C 228.2 171.9, 230.1 166.9, 231.9 166.4 C 233.7 165.9, 235.6 169.3, 237.4 170.6 C 239.2 172.0, 241.1 171.1, 242.9 174.3 C 244.7 177.4, 246.6 187.4, 248.4 189.5 C 250.2 191.6, 252.1 187.4, 253.9 186.8 C 255.7 186.3, 257.6 188.2, 259.4 186.0 C 261.2 183.9, 263.1 177.3, 265.0 174.0 C 266.8 170.7, 268.7 167.6, 270.5 166.3 C 272.4 165.1, 274.2 167.0, 276.1 166.8 C 277.9 166.6, 279.8 164.0, 281.6 165.0 C 283.5 166.0, 285.3 172.5, 287.2 172.7 C 289.1 173.0, 290.9 167.5, 292.8 166.6 C 294.6 165.7, 296.5 167.3, 298.3 167.2 C 300.2 167.0, 302.0 166.7, 303.9 165.7 C 305.7 164.8, 307.6 162.3, 309.4 161.3 C 311.3 160.3, 313.1 161.9, 315.0 159.7 C 316.9 157.5, 318.7 148.0, 320.6 147.9 C 322.4 147.9, 324.3 158.0, 326.1 159.6 C 328.0 161.1, 329.8 155.3, 331.7 157.0 C 333.5 158.7, 335.4 167.2, 337.2 169.6 C 339.1 172.0, 340.9 171.4, 342.8 171.5 C 344.7 171.5, 346.5 168.9, 348.4 169.9 C 350.2 170.9, 352.1 176.9, 353.9 177.5 C 355.8 178.1, 357.6 174.5, 359.5 173.3 C 361.3 172.1, 363.2 169.2, 365.0 170.1 C 366.9 171.1, 368.7 177.3, 370.5 178.9 C 372.3 180.6, 374.2 179.4, 376.0 180.1 C 377.8 180.8, 379.7 182.1, 381.5 183.4 C 383.3 184.6, 385.1 186.6, 387.0 187.8 C 388.8 189.0, 390.6 187.8, 392.4 190.5 C 394.3 193.2, 396.1 203.4, 397.9 203.9 C 399.7 204.3, 401.6 196.7, 403.4 193.1 C 405.2 189.6, 407.1 185.8, 408.9 182.4 C 410.7 179.1, 412.5 175.3, 414.4 172.9 C 416.2 170.4, 418.0 167.2, 419.8 167.7 C 421.7 168.2, 423.5 174.2, 425.3 175.8 C 427.1 177.3, 428.9 175.9, 430.7 177.0 C 432.5 178.1, 434.3 180.0, 436.1 182.4 C 437.9 184.8, 439.6 188.0, 441.4 191.2 C 443.2 194.4, 445.0 200.8, 446.8 201.7 C 448.6 202.5, 450.4 198.7, 452.2 196.3 C 454.0 194.0, 455.8 191.4, 457.6 187.6 C 459.3 183.8, 461.1 175.2, 462.9 173.8 C 464.7 172.4, 466.5 180.8, 468.3 179.2 C 470.1 177.5, 471.9 166.6, 473.7 163.8 C 475.5 161.0, 477.2 163.4, 479.0 162.4 C 480.8 161.5, 482.6 159.4, 484.4 158.3 C 486.2 157.2, 488.1 154.9, 489.9 155.6 C 491.7 156.3, 493.5 162.1, 495.4 162.4 C 497.2 162.7, 499.0 158.9, 500.8 157.5 C 502.6 156.0, 504.5 154.7, 506.3 153.7 C 508.1 152.7, 509.9 152.9, 511.8 151.5 C 513.6 150.1, 515.3 144.3, 517.2 145.1 C 519.1 145.9, 521.2 152.9, 523.2 156.4 C 525.2 160.0, 527.3 163.8, 529.2 166.4 C 531.0 169.1, 532.5 169.9, 534.1 172.1 C 535.8 174.4, 537.5 178.0, 539.1 179.8 C 540.8 181.5, 542.4 183.1, 544.1 182.6 C 545.8 182.1, 547.4 178.4, 549.1 176.8 C 550.7 175.3, 552.4 174.6, 554.0 173.3 C 555.7 172.0, 557.4 169.9, 559.0 169.0 C 560.7 168.2, 562.3 167.8, 564.0 168.1 C 565.6 168.4, 567.3 169.8, 569.0 170.8 C 570.6 171.7, 572.3 172.9, 573.9 174.0 C 575.6 175.2, 577.3 175.4, 578.9 177.7 C 580.6 179.9, 582.2 184.1, 583.9 187.5 C 585.5 191.0, 587.2 198.2, 588.9 198.2 C 590.5 198.3, 592.2 189.6, 593.8 187.7 C 595.5 185.8, 597.1 189.1, 598.8 186.8 C 600.5 184.6, 602.1 175.1, 603.8 174.0 C 605.4 172.9, 607.1 177.7, 608.8 180.4 C 610.4 183.0, 612.1 186.8, 613.7 189.7 C 615.4 192.5, 617.2 200.4, 618.7 197.4 C 620.2 194.4, 621.2 176.3, 622.6 171.5 C 623.9 166.7, 625.4 170.8, 626.8 168.5 C 628.1 166.3, 629.5 157.4, 630.9 158.2 C 632.3 159.0, 633.7 172.6, 635.1 173.3 C 636.5 174.0, 637.9 170.1, 639.3 162.5 C 640.7 155.0, 642.1 133.5, 643.5 128.2 C 644.9 123.0, 646.3 134.9, 647.6 131.0 C 649.0 127.1, 650.4 113.5, 651.8 105.0 C 653.2 96.5, 655.3 84.0, 656.0 79.9"/>
+
+  <!-- Historical milestones -->
+  <circle cx="52.0" cy="180.7" r="2.3" class="gp-dot-m"/>
+  <line x1="52.0" y1="177.2" x2="52.0" y2="110.0" class="gp-stem"/>
+  <text x="56.0" y="98.0" text-anchor="start" class="gp-anno">Roman centurion</text>
+  <text x="56.0" y="108.0" text-anchor="start" class="gp-sub">~38.6 oz/yr</text>
+  <circle cx="143.9" cy="168.0" r="2.3" class="gp-dot-m"/>
+  <line x1="143.9" y1="171.5" x2="143.9" y2="219.0" class="gp-stem"/>
+  <text x="143.9" y="230.0" text-anchor="middle" class="gp-anno">309 · Solidus</text>
+  <text x="143.9" y="240.0" text-anchor="middle" class="gp-sub">Byzantine gold</text>
+  <circle cx="259.4" cy="186.0" r="2.3" class="gp-dot-m"/>
+  <line x1="259.4" y1="182.5" x2="259.4" y2="104.0" class="gp-stem"/>
+  <text x="259.4" y="92.0" text-anchor="middle" class="gp-anno">696 · Gold Dinar</text>
+  <text x="259.4" y="102.0" text-anchor="middle" class="gp-sub">Umayyad</text>
+  <circle cx="425.3" cy="175.8" r="2.3" class="gp-dot-m"/>
+  <line x1="425.3" y1="172.3" x2="425.3" y2="104.0" class="gp-stem"/>
+  <text x="421.3" y="92.0" text-anchor="end" class="gp-anno">1252 · Florin</text>
+  <text x="421.3" y="102.0" text-anchor="end" class="gp-sub">Florence</text>
+  <circle cx="446.8" cy="201.7" r="2.3" class="gp-dot-m"/>
+  <line x1="446.8" y1="205.2" x2="446.8" y2="223.0" class="gp-stem"/>
+  <text x="442.8" y="234.0" text-anchor="end" class="gp-anno">1324 · Mansa Musa</text>
+  <text x="442.8" y="244.0" text-anchor="end" class="gp-sub">Cairo shock</text>
+  <circle cx="517.2" cy="145.1" r="2.3" class="gp-dot-m"/>
+  <line x1="517.2" y1="141.6" x2="517.2" y2="84.0" class="gp-stem"/>
+  <text x="517.2" y="72.0" text-anchor="middle" class="gp-anno">1560 · Jastram</text>
+  <text x="517.2" y="82.0" text-anchor="middle" class="gp-sub">English series</text>
+  <circle cx="544.1" cy="182.6" r="2.3" class="gp-dot-m"/>
+  <line x1="544.1" y1="186.1" x2="544.1" y2="215.0" class="gp-stem"/>
+  <text x="548.1" y="226.0" text-anchor="end" class="gp-anno">1650 · New World</text>
+  <text x="548.1" y="236.0" text-anchor="end" class="gp-sub">bullion influx</text>
+
+  <!-- Modern markers -->
+  <circle cx="639.9" cy="157.0" r="2.3" class="gp-dot-m"/>
+  <line x1="639.9" y1="160.5" x2="639.9" y2="215" class="gp-stem"/>
+  <text x="652.0" y="226" text-anchor="end" class="gp-anno">1971</text>
+  <text x="652.0" y="236" text-anchor="end" class="gp-sub">peg ends</text>
+
+  <circle cx="656.0" cy="79.9" r="2.6" class="gp-dot"/>
+  <text x="650.0" y="82.9" text-anchor="end" class="gp-anno">2025</text>
+</svg>
+</figure>

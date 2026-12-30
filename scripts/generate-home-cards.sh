@@ -80,5 +80,7 @@ make_card "buffetts-leverage" \
   "$IMG/buffetts-leverage/og_figure.png"
 make_card "leverage-and-risk-parity" \
   "$IMG/leverage-and-risk-parity/og_figure.png"
+make_card "what-are-you-up-to" \
+  "$IMG/what-are-you-up-to/og_figure.svg"
 
 echo "Done."

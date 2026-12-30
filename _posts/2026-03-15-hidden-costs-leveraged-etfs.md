@@ -22,7 +22,7 @@ A 3x fund with $100 of investor capital needs $300 of exposure. The extra $200 c
 
 ![How a 3x LETF creates leverage](/assets/images/hidden-costs-leveraged-etfs/fig_leverage_mechanics.svg){: width="900" height="500"}
 
-That rate never shows up in the expense ratio. It shows up in the price chart. [We measured it](https://drive.google.com/file/d/14E0phxNhliy_Qc-kBPPbRAkaedBxe3ma/view) across 109 long-only LETFs covering $125 billion in assets. For each fund, we compared the actual return against what a version borrowing at the [risk-free rate](https://www.investopedia.com/terms/r/risk-freerate.asp) would have delivered, net of stated expenses. The residual is the [financing premium](https://drive.google.com/file/d/14E0phxNhliy_Qc-kBPPbRAkaedBxe3ma/view), or the hidden cost of leverage.
+That rate never shows up in the expense ratio. It shows up in the price chart. [We measured it](https://chat.2factor.finance/durable-leverage.pdf) across 109 long-only LETFs covering $125 billion in assets. For each fund, we compared the actual return against what a version borrowing at the [risk-free rate](https://www.investopedia.com/terms/r/risk-freerate.asp) would have delivered, net of stated expenses. The residual is the [financing premium](https://chat.2factor.finance/durable-leverage.pdf), or the hidden cost of leverage.
 
 The premia vary a lot.
 

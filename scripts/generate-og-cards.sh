@@ -186,6 +186,10 @@ make_card "leverage-and-risk-parity" 10 \
   "$IMG/leverage-and-risk-parity/og_figure.png" \
   "$BG" "$TEXT" "$MUTED" "$TINT"
 
+make_card "what-are-you-up-to" 11 \
+  "$IMG/what-are-you-up-to/og_figure.svg" \
+  "$BG" "$TEXT" "$MUTED" "$TINT"
+
 # Site default — used for the home page and any page without its own image.
 make_brand_card "default" \
   "$BG" "$TEXT" "$MUTED" "$TINT" \

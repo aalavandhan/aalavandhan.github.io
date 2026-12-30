@@ -4,7 +4,7 @@ title: Research
 permalink: /research/
 ---
 
-- Durable Leverage: Volatility Segmentation for Buy-and-Hold Leverage (<a href="https://drive.google.com/file/d/14E0phxNhliy_Qc-kBPPbRAkaedBxe3ma/view" target="_blank">PDF</a>, <a href="https://drive.google.com/file/d/1VPu2SOqdjIAz22j7rs_k-D0upghCBoWm/view" target="_blank">supplementary</a>). *2factor Research*, 2026.
+- Durable Leverage: Volatility Segmentation for Buy-and-Hold Leverage (<a href="https://chat.2factor.finance/durable-leverage.pdf" target="_blank">PDF</a>, <a href="https://chat.2factor.finance/durable-leverage-appendix.pdf" target="_blank">supplementary</a>). *2factor Research*, 2026.
 - SPOT: An Inflation Resistant Store of Value (<a href="/papers/spot-inflation-resistant-store-of-value.pdf" target="_blank">PDF</a>). *Ampleforth Research*, 2022.
 - <a href="https://docs.ampleforth.org/reports/ampleforth-network-durability" target="_blank">Ampleforth Network Durability</a> (<a href="/papers/ampleforth-network-durability.pdf" target="_blank">PDF</a>). *Ampleforth Research*, 2021.
 - <a href="https://ieeexplore.ieee.org/document/8847050" target="_blank">Protecting against inference attacks on co-location data</a> (<a href="/papers/protecting-against-inference-attacks-co-location.pdf" target="_blank">PDF</a>). *IEEE International Conference on Computer Communications and Networks (ICCCN)*, 2019.

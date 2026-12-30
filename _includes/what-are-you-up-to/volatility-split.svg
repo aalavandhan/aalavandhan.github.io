@@ -1,0 +1,4 @@
+<figure class="vs-figure" style="margin:40px 0;">
+  <canvas id="vol-split-canvas" width="680" height="250" role="img" aria-label="Animated volatility split diagram showing a Bitcoin or gold standing wave splitting into a near-flat low-volatility wave and a magnified-volatility wave" style="display:block;width:100%;height:auto;background:var(--ui-surface,#fafafa);border:1px solid var(--ui-border,#e6e6e6);border-radius:4px;"></canvas>
+  <script defer src="/assets/js/what-are-you-up-to/volatility-split.js"></script>
+</figure>

@@ -1,0 +1,227 @@
+<figure class="kc-figure" style="max-width:480px;margin:40px auto;">
+<svg class="kc-svg" viewBox="0 0 480 370" width="480" height="370" role="img" aria-label="Kelly curve plotting long-run compound growth rate against leverage multiple, peaking at Kelly optimal leverage L* and turning negative past 2L*" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="kc-pos-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="currentColor" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="currentColor" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="kc-neg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c2410c" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#c2410c" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .kc-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: var(--ui-surface, #fafafa);
+      border: 1px solid var(--ui-border, #e6e6e6);
+      border-radius: 6px;
+      color: var(--page-text, #292929);
+    }
+    .kc-axis { stroke: var(--page-muted, #757575); stroke-width: 1; opacity: 0.45; }
+    .kc-zero { stroke: var(--page-muted, #757575); stroke-width: 1; opacity: 0.55; }
+    .kc-guide { stroke: var(--page-muted, #757575); stroke-width: 1; stroke-dasharray: 2.5 3.5; opacity: 0.45; }
+    .kc-tick-mark { stroke: var(--page-muted, #757575); stroke-width: 1; opacity: 0.5; }
+    .kc-curve {
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.1;
+      stroke-linecap: round;
+    }
+    .kc-curve-neg {
+      fill: none;
+      stroke: #b91c1c;
+      stroke-width: 2;
+      stroke-dasharray: 4 3.5;
+      stroke-linecap: round;
+      opacity: 0.85;
+    }
+    .kc-dot-peak { fill: currentColor; }
+    .kc-dot-halo { fill: currentColor; opacity: 0.14; }
+    .kc-dot-pulse {
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      opacity: 0;
+    }
+    .kc-dot-open { fill: var(--ui-surface, #fafafa); stroke: currentColor; stroke-width: 1.75; }
+    .kc-dot-zero { fill: var(--ui-surface, #fafafa); stroke: #b91c1c; stroke-width: 1.6; opacity: 0.9; }
+    .kc-header {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      fill: currentColor;
+    }
+    .kc-kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9.5px;
+      letter-spacing: 0.08em;
+      fill: var(--page-muted, #757575);
+    }
+    .kc-tick {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10.5px;
+      fill: var(--page-muted, #757575);
+    }
+    .kc-anno {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      fill: currentColor;
+    }
+    .kc-anno-strong {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11.5px;
+      font-weight: 600;
+      fill: currentColor;
+    }
+    .kc-anno-sub {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9.5px;
+      fill: var(--page-muted, #757575);
+    }
+    .kc-anno-neg {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      fill: #b91c1c;
+      opacity: 0.9;
+    }
+
+    /* Draw-in & pulse animations */
+    .kc-svg .kc-fade-pos,
+    .kc-svg .kc-fade-peak,
+    .kc-svg .kc-fade-neg { opacity: 0; transition: opacity 0.55s ease; }
+    .kc-svg.kc-drawn .kc-fade-pos { opacity: 1; transition-delay: 0.45s; }
+    .kc-svg.kc-drawn .kc-fade-peak { opacity: 1; transition-delay: 0.72s; }
+    .kc-svg.kc-drawn .kc-fade-neg { opacity: 1; transition-delay: 1.35s; }
+
+    @keyframes kc-pulse {
+      0%   { transform: scale(1);   opacity: 0.55; }
+      72%  { transform: scale(3.6); opacity: 0;    }
+      100% { transform: scale(3.6); opacity: 0;    }
+    }
+    .kc-svg.kc-drawn .kc-dot-pulse {
+      animation: kc-pulse 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.95s infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .kc-svg .kc-fade-pos,
+      .kc-svg .kc-fade-peak,
+      .kc-svg .kc-fade-neg { opacity: 1 !important; transition: none !important; }
+      .kc-svg.kc-drawn .kc-dot-pulse { animation: none !important; }
+    }
+  </style>
+
+  <!-- Header -->
+  <text x="60" y="26" class="kc-header">Compound growth vs. leverage</text>
+  <text x="450" y="26" text-anchor="end" class="kc-kicker">KELLY CURVE</text>
+
+  <!-- Soft area fills -->
+  <path class="kc-fade-pos" d="M 60 234 Q 216 -62 372 234 Z" fill="url(#kc-pos-grad)"/>
+  <path class="kc-fade-neg" d="M 372 234 Q 391.2 270.5 410.5 316 L 450 316 L 450 234 Z" fill="url(#kc-neg-grad)"/>
+
+  <!-- Axes & reference lines -->
+  <line x1="60" y1="50" x2="60" y2="316" class="kc-axis"/>
+  <line x1="60" y1="234" x2="450" y2="234" class="kc-zero"/>
+  <line x1="60" y1="316" x2="450" y2="316" class="kc-axis"/>
+
+  <!-- Horizontal & vertical reference guides -->
+  <g class="kc-fade-pos">
+    <line x1="60" y1="123" x2="138" y2="123" class="kc-guide"/>
+    <line x1="138" y1="123" x2="138" y2="316" class="kc-guide"/>
+  </g>
+  <g class="kc-fade-peak">
+    <line x1="60" y1="86" x2="216" y2="86" class="kc-guide"/>
+    <line x1="216" y1="86" x2="216" y2="316" class="kc-guide"/>
+  </g>
+  <g class="kc-fade-neg">
+    <line x1="372" y1="234" x2="372" y2="316" class="kc-guide"/>
+  </g>
+
+  <!-- Y-axis ticks & label -->
+  <text x="52" y="89.5" text-anchor="end" class="kc-tick">max</text>
+  <text x="52" y="126.5" text-anchor="end" class="kc-tick">75%</text>
+  <text x="52" y="237.5" text-anchor="end" class="kc-tick">0</text>
+  <text x="18" y="183" text-anchor="middle" transform="rotate(-90 18 183)" class="kc-kicker">COMPOUND GROWTH</text>
+
+  <!-- Kelly parabola (exact quadratic Bezier) -->
+  <path class="kc-curve" d="M 60 234 Q 216 -62 372 234"/>
+  <path class="kc-curve-neg kc-fade-neg" d="M 372 234 Q 391.2 270.5 410.5 316"/>
+
+  <!-- Key points -->
+  <g class="kc-fade-peak">
+    <g transform="translate(216 86)">
+      <circle cx="0" cy="0" r="4.5" class="kc-dot-pulse"/>
+    </g>
+    <circle cx="216" cy="86" r="8" class="kc-dot-halo"/>
+    <circle cx="216" cy="86" r="3.6" class="kc-dot-peak"/>
+  </g>
+  <circle cx="138" cy="123" r="3.4" class="kc-dot-open kc-fade-pos"/>
+  <circle cx="372" cy="234" r="3.2" class="kc-dot-zero kc-fade-neg"/>
+
+  <!-- Annotations -->
+  <text x="216" y="69" text-anchor="middle" class="kc-anno-strong kc-fade-peak">Kelly optimal (L*)</text>
+
+  <g class="kc-fade-pos">
+    <text x="130" y="102" text-anchor="end" class="kc-anno">Half-Kelly</text>
+    <text x="130" y="114.5" text-anchor="end" class="kc-anno-sub">½ vol</text>
+  </g>
+
+  <g class="kc-fade-neg">
+    <text x="362" y="274" text-anchor="end" class="kc-anno-neg">Over-levered</text>
+    <text x="362" y="288" text-anchor="end" class="kc-anno-sub">negative compounding</text>
+  </g>
+
+  <!-- X-axis ticks & labels -->
+  <line x1="60" y1="316" x2="60" y2="320" class="kc-tick-mark"/>
+  <line x1="138" y1="316" x2="138" y2="320" class="kc-tick-mark"/>
+  <line x1="216" y1="316" x2="216" y2="320" class="kc-tick-mark"/>
+  <line x1="372" y1="316" x2="372" y2="320" class="kc-tick-mark"/>
+
+  <text x="60" y="335" text-anchor="middle" class="kc-tick">0×</text>
+  <text x="138" y="335" text-anchor="middle" class="kc-tick">½ L*</text>
+  <text x="216" y="335" text-anchor="middle" class="kc-tick">L*</text>
+  <text x="372" y="335" text-anchor="middle" class="kc-tick">2 L*</text>
+  <text x="255" y="356" text-anchor="middle" class="kc-kicker">LEVERAGE MULTIPLE</text>
+</svg>
+<script>
+(function() {
+  var svg = document.currentScript.previousElementSibling;
+  var curve = svg.querySelector('.kc-curve');
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (reduced || !curve || !curve.getTotalLength) {
+    svg.classList.add('kc-drawn');
+    return;
+  }
+
+  var len = curve.getTotalLength();
+  curve.style.strokeDasharray = len;
+  curve.style.strokeDashoffset = len;
+
+  function play() {
+    if (svg.classList.contains('kc-drawn')) return;
+    svg.classList.add('kc-drawn');
+    curve.style.transition = 'stroke-dashoffset 1.35s cubic-bezier(0.22, 1, 0.36, 1)';
+    requestAnimationFrame(function() {
+      curve.style.strokeDashoffset = '0';
+    });
+  }
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries) {
+      if (entries[0].isIntersecting) {
+        play();
+        io.disconnect();
+      }
+    }, { threshold: 0.3 });
+    io.observe(svg);
+  } else {
+    play();
+  }
+})();
+</script>
+</figure>

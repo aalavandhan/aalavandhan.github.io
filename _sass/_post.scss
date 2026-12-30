@@ -74,6 +74,90 @@
   cursor: zoom-in;
 }
 
+.post-content .video-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 40px auto;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--ui-border);
+  background: #141412;
+}
+
+.post-content .video-embed iframe,
+.post-content .video-embed-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: none;
+}
+
+.post-content .video-embed-poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  pointer-events: none;
+  filter: brightness(0.92);
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.post-content .video-embed[data-state="playing"] .video-embed-poster,
+.post-content .video-embed[data-state="loading"] .video-embed-poster {
+  opacity: 0;
+}
+
+.post-content .video-embed[data-state="paused"] .video-embed-poster {
+  opacity: 1;
+  filter: brightness(0.55);
+}
+
+.post-content .video-embed-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.post-content .video-embed[data-state="playing"] .video-embed-overlay {
+  opacity: 0;
+}
+
+.post-content .video-embed-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 20, 18, 0.65);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #f7f7f5;
+  pointer-events: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.post-content .video-embed-overlay:hover .video-embed-play {
+  transform: translate(-50%, -50%) scale(1.07);
+  background: rgba(20, 20, 18, 0.82);
+}
+
 /* Dark mode: back the line-art figures with a muted light panel so their dark
    strokes stay legible. Matched on both src and data-src — the scroll-in
    animation moves the real path onto data-src and cache-busts src. */
