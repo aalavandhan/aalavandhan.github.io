@@ -5,7 +5,7 @@ subtitle: "Same old, same old"
 date: 2026-12-29
 categories: finance
 image: /assets/images/og/what-are-you-up-to.png
-description: "Why I've spent close to a decade working on the same problem: ideal money, conservation of volatility, and long-duration leverage."
+description: "When I run into old friends after years, they're always perplexed when I tell them I've been working on basically the same thing for close to a decade."
 ---
 
 When I run into old friends after years, they normally ask what I'm working on — and they're always perplexed when I tell them it's been basically the same thing for close to a decade.
